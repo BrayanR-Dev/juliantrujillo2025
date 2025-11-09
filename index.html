@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/output.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap" rel="stylesheet">
+    <title>CIRUGÍA ESTÉTICA FACIAL - DR JULIAN TRUJILLO</title>
+</head>
+
+<body>
+    <header class="fondo1">
+        <!-- Navbar -->
+        <nav class="border-b border-white/50 py-6">
+            <div class="flex items-center justify-around container mx-auto px-4">
+                <div>
+                    <img src="./img/logo.svg" alt="Logo" class="h-10">
+                </div>
+                <div class="hidden md:block text-white font-medium space-x-6">
+                    <a href="#inicio" class="hover:text-red-500 transition">Inicio</a>
+                    <a href="#" class="hover:text-red-500 transition">Dr Julián Trujillo</a>
+                    <a href="#Procedimientos" class="hover:text-red-500 transition">Procedimientos</a>
+                    <a href="#Testimonios" class="hover:text-red-500 transition">Testimonios</a>
+                    <a href="#PielGruesa" class="hover:text-red-500 transition">Piel Gruesa</a>
+                    <a href="#contacto" class="hover:text-red-500 transition">Contacto</a>
+                </div>
+                <a href="tel:+57-317-432-8139"
+                    class="md:flex hidden gap-4 bg-red-600 hover:bg-red-700 transition py-3 px-5 rounded-full">
+                    <svg class="size-8" viewBox="0 0 24 24" fill="white">
+                        <path
+                            d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z" />
+                    </svg>
+                    <p class="text-white font-medium text-xl">Llama ya</p>
+                </a>
+            </div>
+        </nav>
+        <nav id="nav-mobile"
+            class="fixed top-0 left-0 right-0 py-6 bg-blue-950/90 backdrop-blur-sm z-50 transition-transform duration-500 -translate-y-full">
+            <div class="flex items-center justify-around container mx-auto px-4">
+                <div>
+                    <img src="./img/logo.svg" alt="Logo" class="h-10">
+                </div>
+                <div class="hidden text-white font-medium md:block space-x-4">
+                    <a href="#inicio" class="hover:bg-black/30 py-1 px-2 rounded-md">Inicio</a>
+                    <a href="#drjuliantrujillo" class="hover:bg-black/30 py-1 px-2 rounded-md">Dr Julián Trujillo</a>
+                    <a href="#procedimientos" class="hover:bg-black/30 py-1 px-2 rounded-md">Procedimientos</a>
+                    <a href="#testimonios" class="hover:bg-black/30 py-1 px-2 rounded-md">Testimonios</a>
+                    <a href="#PielGruesa" class="hover:bg-black/30 py-1 px-2 rounded-md">Piel Gruesa</a>
+                    <a href="#contacto" class="hover:bg-black/30 py-1 px-2 rounded-md">Contacto</a>
+                </div>
+                <a href="tel:+57-317-432-8139"
+                    class="hidden md:flex hidden gap-4 bg-red-600 hover:bg-red-700 transition py-3 px-5 rounded-full">
+                    <svg class="size-8" viewBox="0 0 24 24" fill="white">
+                        <path
+                            d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z" />
+                    </svg>
+                    <p class="text-white font-medium text-xl">Llama ya</p>
+                </a>
+                <button id="boton-mobil" class="block md:hidden text-white">
+                    <svg class="size-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+            <div id="menu-mobil" class="hidden text-white font-medium flex gap-2 flex-col mt-4 text-end px-4">
+                <a href="#" class="hover:bg-black/30 py-1 px-2 rounded-md">Inicio</a>
+                <a href="#drjuliantrujillo" class="hover:bg-black/30 py-1 px-2 rounded-md">Dr Julián Trujillo</a>
+                <a href="#procedimientos" class="hover:bg-black/30 py-1 px-2 rounded-md">Procedimientos</a>
+                <a href="#testimonios" class="hover:bg-black/30 py-1 px-2 rounded-md">Testimonios</a>
+                <a href="#PielGruesa" class="hover:bg-black/30 py-1 px-2 rounded-md">Piel Gruesa</a>
+                <a href="#contacto" class="hover:bg-black/30 py-1 px-2 rounded-md">Contacto</a>
+            </div>
+        </nav>
+        <div class="container mx-auto">
+            <div class="carousel-container">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- Slide 1 -->
+                    <div class="carousel-slide">
+                        <div
+                            class="flex flex-col md:flex-row items-center justify-between md:justify-center  md:px-4 h-full pt-3">
+                            <div
+                                class="flex flex-col items-center text-white text-center max-w-xl md:space-y-4 md:px-2">
+                                <p class="text-xl md:text-4xl font-medium">Ciruía Estética</p>
+                                <p class="text-4xl md:text-7xl font-kaushan mb-4">Rinoplastia en Cali</p>
+                                <p class="text-xl md:text-4xl font-medium">Luce una nariz perfilada en<br
+                                        class="blok md:hidden"> armonía con tu rostro</p>
+                                <p class="text-xl md:text-4xl font-medium mb-4">Agenda tu valoración virtual</p>
+                                <a href="https://bit.ly/3RELAFo" target="_blank" rel="noopener noreferrer"
+                                    class="bg-green-600 hover:bg-green-700 transition-colors px-6 py-4 my-5 font-bold rounded-full flex items-center justify-center gap-3">
+                                    <svg fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 10.92 10.92" width="25"
+                                        height="25">
+                                        <path
+                                            d="M10.92 5.32c0,2.94 -2.4,5.32 -5.36,5.32 -0.94,0 -1.82,-0.24 -2.59,-0.66l-2.97 0.94 0.97 -2.85c-0.49,-0.8 -0.77,-1.74 -0.77,-2.75 0,-2.94 2.4,-5.32 5.36,-5.32 2.96,0 5.36,2.38 5.36,5.32zm-5.36 -4.47c-2.49,0 -4.51,2 -4.51,4.47 0,0.98 0.32,1.89 0.86,2.62l-0.56 1.66 1.73 -0.55c0.71,0.47 1.56,0.74 2.48,0.74 2.49,0 4.51,-2 4.51,-4.47 0,-2.47 -2.02,-4.47 -4.51,-4.47zm2.71 5.7c-0.04,-0.06 -0.12,-0.09 -0.25,-0.16 -0.14,-0.06 -0.78,-0.38 -0.9,-0.42 -0.12,-0.04 -0.21,-0.07 -0.3,0.06 -0.09,0.13 -0.34,0.43 -0.41,0.52 -0.08,0.08 -0.16,0.09 -0.29,0.03 -0.13,-0.07 -0.55,-0.2 -1.06,-0.65 -0.39,-0.34 -0.65,-0.77 -0.73,-0.9 -0.07,-0.13 -0.01,-0.2 0.06,-0.27 0.06,-0.06 0.13,-0.15 0.2,-0.23 0.06,-0.07 0.09,-0.13 0.13,-0.21 0.04,-0.09 0.02,-0.17 -0.01,-0.23 -0.03,-0.07 -0.3,-0.71 -0.41,-0.97 -0.11,-0.26 -0.22,-0.22 -0.29,-0.22 -0.08,0 -0.17,-0.01 -0.25,-0.01 -0.09,0 -0.24,0.03 -0.36,0.16 -0.12,0.14 -0.46,0.45 -0.46,1.09 0,0.64 0.48,1.26 0.54,1.35 0.07,0.09 0.91,1.45 2.25,1.97 1.33,0.52 1.33,0.35 1.57,0.33 0.24,-0.03 0.78,-0.32 0.89,-0.62 0.11,-0.31 0.11,-0.57 0.08,-0.62z"
+                                            fill="#fff" />
+                                    </svg>
+                                    <p class="text-xl">Más info por Whatsapp</p>
+                                </a>
+                            </div>
+                            <div>
+                                <img src="./img/rino.webp" alt="Dr. Julián Trujillo"
+                                    class="h-[312px] md:h-auto mask-b-from-90%">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-slide">
+                        <div
+                            class="flex flex-col-reverse md:flex-row items-center justify-between md:justify-center  md:px-4 h-full pt-3">
+                            <div>
+                                <img src="./img/facial.webp" alt="Dr. Julián Trujillo"
+                                    class=" h-[312px] md:h-auto mask-b-from-90%">
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-white text-center max-w-xl md:space-y-4 md:px-2">
+                                <p class="text-xl md:text-4xl font-medium">Rejuvenecimiento</p>
+                                <p class="text-4xl md:text-7xl font-kaushan mb-4">Facial</p>
+                                <p class="text-xl md:text-4xl font-medium">Todos los procedimientos<br
+                                        class="blok md:hidden">para realizar la belleza de tu rostro</p>
+                                <p class="text-xl md:text-4xl font-medium mb-4">Agenda tu valoración virtual</p>
+                                <a href="https://bit.ly/3RELAFo" target="_blank" rel="noopener noreferrer"
+                                    class="bg-green-600 hover:bg-green-700 transition-colors px-6 py-4 my-5 font-bold rounded-full flex items-center justify-center gap-3">
+                                    <svg fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 10.92 10.92" width="25"
+                                        height="25">
+                                        <path
+                                            d="M10.92 5.32c0,2.94 -2.4,5.32 -5.36,5.32 -0.94,0 -1.82,-0.24 -2.59,-0.66l-2.97 0.94 0.97 -2.85c-0.49,-0.8 -0.77,-1.74 -0.77,-2.75 0,-2.94 2.4,-5.32 5.36,-5.32 2.96,0 5.36,2.38 5.36,5.32zm-5.36 -4.47c-2.49,0 -4.51,2 -4.51,4.47 0,0.98 0.32,1.89 0.86,2.62l-0.56 1.66 1.73 -0.55c0.71,0.47 1.56,0.74 2.48,0.74 2.49,0 4.51,-2 4.51,-4.47 0,-2.47 -2.02,-4.47 -4.51,-4.47zm2.71 5.7c-0.04,-0.06 -0.12,-0.09 -0.25,-0.16 -0.14,-0.06 -0.78,-0.38 -0.9,-0.42 -0.12,-0.04 -0.21,-0.07 -0.3,0.06 -0.09,0.13 -0.34,0.43 -0.41,0.52 -0.08,0.08 -0.16,0.09 -0.29,0.03 -0.13,-0.07 -0.55,-0.2 -1.06,-0.65 -0.39,-0.34 -0.65,-0.77 -0.73,-0.9 -0.07,-0.13 -0.01,-0.2 0.06,-0.27 0.06,-0.06 0.13,-0.15 0.2,-0.23 0.06,-0.07 0.09,-0.13 0.13,-0.21 0.04,-0.09 0.02,-0.17 -0.01,-0.23 -0.03,-0.07 -0.3,-0.71 -0.41,-0.97 -0.11,-0.26 -0.22,-0.22 -0.29,-0.22 -0.08,0 -0.17,-0.01 -0.25,-0.01 -0.09,0 -0.24,0.03 -0.36,0.16 -0.12,0.14 -0.46,0.45 -0.46,1.09 0,0.64 0.48,1.26 0.54,1.35 0.07,0.09 0.91,1.45 2.25,1.97 1.33,0.52 1.33,0.35 1.57,0.33 0.24,-0.03 0.78,-0.32 0.89,-0.62 0.11,-0.31 0.11,-0.57 0.08,-0.62z"
+                                            fill="#fff" />
+                                    </svg>
+                                    <p class="text-xl">Más info por Whatsapp</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="carousel-slide">
+                        <div class="flex flex-col md:flex-row items-center justify-center md:px-4 pt-3">
+                            <div
+                                class="flex flex-col items-center text-white text-center max-w-xl md:space-y-4 md:px-2">
+                                <p class="text-xl md:text-4xl font-medium">Pionero en cirugía de</p>
+                                <p class="text-4xl md:text-7xl font-kaushan mb-4">Rejuvenecimiento facial <br
+                                        class="blok md:hidden"> en Colombia
+                                </p>
+                                <p class="text-xl md:text-4xl font-medium">Cosmética, de Rejuvenecimiento y <br
+                                        class="blok md:hidden">
+                                    reconstructiva</p>
+                                <p class="text-xl md:text-4xl font-medium mb-4">Agenda tu valoración virtual</p>
+                                <a href="https://bit.ly/3RELAFo" target="_blank" rel="noopener noreferrer"
+                                    class="bg-green-600 hover:bg-green-700 transition-colors px-6 py-4 my-5 font-bold rounded-full flex items-center justify-center gap-3">
+                                    <svg fill-rule="evenodd" clip-rule="evenodd" viewBox="0 0 10.92 10.92" width="25"
+                                        height="25">
+                                        <path
+                                            d="M10.92 5.32c0,2.94 -2.4,5.32 -5.36,5.32 -0.94,0 -1.82,-0.24 -2.59,-0.66l-2.97 0.94 0.97 -2.85c-0.49,-0.8 -0.77,-1.74 -0.77,-2.75 0,-2.94 2.4,-5.32 5.36,-5.32 2.96,0 5.36,2.38 5.36,5.32zm-5.36 -4.47c-2.49,0 -4.51,2 -4.51,4.47 0,0.98 0.32,1.89 0.86,2.62l-0.56 1.66 1.73 -0.55c0.71,0.47 1.56,0.74 2.48,0.74 2.49,0 4.51,-2 4.51,-4.47 0,-2.47 -2.02,-4.47 -4.51,-4.47zm2.71 5.7c-0.04,-0.06 -0.12,-0.09 -0.25,-0.16 -0.14,-0.06 -0.78,-0.38 -0.9,-0.42 -0.12,-0.04 -0.21,-0.07 -0.3,0.06 -0.09,0.13 -0.34,0.43 -0.41,0.52 -0.08,0.08 -0.16,0.09 -0.29,0.03 -0.13,-0.07 -0.55,-0.2 -1.06,-0.65 -0.39,-0.34 -0.65,-0.77 -0.73,-0.9 -0.07,-0.13 -0.01,-0.2 0.06,-0.27 0.06,-0.06 0.13,-0.15 0.2,-0.23 0.06,-0.07 0.09,-0.13 0.13,-0.21 0.04,-0.09 0.02,-0.17 -0.01,-0.23 -0.03,-0.07 -0.3,-0.71 -0.41,-0.97 -0.11,-0.26 -0.22,-0.22 -0.29,-0.22 -0.08,0 -0.17,-0.01 -0.25,-0.01 -0.09,0 -0.24,0.03 -0.36,0.16 -0.12,0.14 -0.46,0.45 -0.46,1.09 0,0.64 0.48,1.26 0.54,1.35 0.07,0.09 0.91,1.45 2.25,1.97 1.33,0.52 1.33,0.35 1.57,0.33 0.24,-0.03 0.78,-0.32 0.89,-0.62 0.11,-0.31 0.11,-0.57 0.08,-0.62z"
+                                            fill="#fff" />
+                                    </svg>
+                                    <p class="text-xl">Más info por Whatsapp</p>
+                                </a>
+                            </div>
+                            <div class="mt-2 md:mt-0">
+                                <img src="./img/drjuliantrujillo.webp" alt="Dr. Julián Trujillo"
+                                    class="h-[312px] md:h-auto mask-b-from-90%">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Botones de navegación -->
+                <button onclick="prevSlide()"
+                    class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/30 text-white p-3 rounded-full backdrop-blur-sm transition-all z-10"
+                    aria-label="Anterior">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+
+                <button onclick="nextSlide()"
+                    class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/30 text-white p-3 rounded-full backdrop-blur-sm transition-all z-10"
+                    aria-label="Siguiente">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+
+                <!-- Indicadores -->
+                <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-3 z-10" id="indicators">
+                    <button onclick="goToSlide(0)" class="indicator w-3 h-3 rounded-full bg-white transition-all"
+                        aria-label="Ir a diapositiva 1"></button>
+                    <button onclick="goToSlide(1)" class="indicator w-3 h-3 rounded-full bg-white/50 transition-all"
+                        aria-label="Ir a diapositiva 2"></button>
+                    <button onclick="goToSlide(2)" class="indicator w-3 h-3 rounded-full bg-white/50 transition-all"
+                        aria-label="Ir a diapositiva 3"></button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="fondo2">
+            <div class="container mx-auto">
+                <div id="drjuliantrujillo"
+                    class="flex flex-col md:flex-row gap-10 justify-center items-center pt-10 md:pt-28 md:pb-20">
+                    <div class="flex flex-col items-center justify-center text-center">
+                        <p class="text-lg font-medium mb-2">Especialista en Rinoplastia en Cali</p>
+                        <h2
+                            class="text-xl md:text-3xl font-bold mb-5 md:mb-11 bg-linear-to-r from-[#314fb5] to-[#14b69c] bg-clip-text text-transparent">
+                            Cirujano Plástico Facial <br> Doctor Julián Trujillo
+                            Piedrahita</h2>
+                        <div
+                            class="max-w-[650px] space-y-6 text-black/60 font-semibold text-sm md:text-base px-5 md:px0">
+                            <p class="md:leading-7">El doctor Julian Trujillo Piedrahita es un especialista en Cirugia
+                                Plástica Facial Y
+                                Otorrinolaringologia con más de 30 años de experiencia realizando cirugías estéticas y
+                                reconstructivas faciales con un altísimo grado de éxito y con la gran satisfacción de
+                                los
+                                pacientes.</p>
+                            <p class="md:leading-7">Realizó sus especializaciones en instituciones destacadas como las
+                                más
+                                reconocidas y
+                                prestigiosas del mundo y es miembro de la Sociedades Colombiana de Cirugía Plástica
+                                Facial,
+                                Y Asociación Colombiana de Otorrinolatingologia así como la Federacion Internacional de
+                                Sociedades Cirugía Plastica y Reconstructiva Facial.</p>
+                        </div>
+                    </div>
+                    <div class="flex justify-center items-center relative">
+                        <div class="p-2 rounded-xl bg-gradient-to-r from-[#314fb5] to-[#14b69c] z-10">
+                            <iframe class="w-[350px] md:w-[600px] h-[213px] md:h-[337px] rounded-lg"
+                                src="https://www.youtube.com/embed/zv-ZmchOqqM"
+                                title="Dr. JULIÁN TRUJILLO EXPLICA POR QUÉ PACIENTES MÁS JÓVENES SE RALIZAN REJUVENECIMIENTO FACIAL"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <div class="absolute bottom-0 left-0 translate-y-1/5 -translate-x-1/5">
+                            <span>
+                                <img src="./img/video-shape-1.png" alt="">
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                <div id="procedimientos" class="pt-20">
+                    <h2 class="text-white text-4xl font-semibold text-center mb-40">Conoce los diferentes procedimientos
+                        quirúrgicos <br>
+                        que el Doctor Julían Trujillo tiene para ti</h2>
+                    <div class="grid pb-30 place-items-start grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 mx-6 mt-6">
+                        <div class="card">
+                            <div class="flex justify-center">
+                                <img src="./img/01.webp" alt="" class="card-img">
+                            </div>
+                            <h3 class="card-titulo">Cirugía de Nariz</h3>
+                            <p class="card-parrafo">La Rinoplastia en Cali mejora enormemente su apariencia. Al
+                                armonizar su nariz, mejoran sus demás estructuras faciales, es uno de los procedimientos
+                                más difíciles, ya que cada nariz es diferente y requiere colocarse en manos de un
+                                experto con experiencia que le brinde a usted confiabilidad.</p>
+                            <div class="card-contenedorboton">
+                                <a class="whatsapp-button card-boton">
+                                    <img src="" alt="">
+                                    <p class="font-bold text-white">Más info</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="card mt-30 md:mt-0">
+                            <div class="flex justify-center">
+                                <img src="./img/02.webp" alt="" class="card-img">
+                            </div>
+                            <h3 class="card-titulo">Rejuvenecimiento Facial Quirúrgico</h3>
+                            <p class="card-parrafo">El tratamiento quirúrgico debe de incluir abordar la corrección de
+                                descenso de las cejas
+                                y/o de los párpados superiores, aparición de bolsas de grasa en los parpados inferiores,
+                                también la región de los pómulos, los cachetes y el cuello se descienden.</p>
+                            <div class="card-contenedorboton">
+                                <a class="whatsapp-button card-boton">
+                                    <img src="" alt="">
+                                    <p class="font-bold text-white">Más info</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="card mt-30 md:mt-0">
+                            <div class="flex justify-center">
+                                <img src="./img/03.webp" alt="" class="card-img">
+                            </div>
+                            <h3 class="card-titulo">Rejuvenecimiento del tercio medio facial</h3>
+                            <p class="card-parrafo">El envejecimiento del Tercio Medio Facial inicia a partir de los 28
+                                años y se
+                                manifiesta
+                                con la herniación de la grasa orbitaria, exacerbación del surco nasogeniano,
+                                descenso
+                                del complejo malar y atrofia de la grasa facial.</p>
+                            <div class="card-contenedorboton">
+                                <a class="whatsapp-button card-boton">
+                                    <img src="" alt="">
+                                    <p class="font-bold text-white">Más info</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="card mt-30">
+                            <div class="flex justify-center">
+                                <img src="./img/04.webp" alt="" class="card-img">
+                            </div>
+                            <h3 class="card-titulo">Cirugía de frente y cejas</h3>
+                            <p class="card-parrafo">Con el paso de los años, las líneas de expresión se acentúan y las
+                                cejas van
+                                entristeciendo la mirada. Contamos con técnicas quirúrgicas modernas para ofrecerle
+                                a
+                                los pacientes un procedimiento mínimamente invasivo, con cicatrices casi invisibles
+                                o
+                                imperceptibles que darán un aspecto rejuvenecido al rostro.</p>
+                            <div class="card-contenedorboton">
+                                <a class="whatsapp-button card-boton">
+                                    <img src="" alt="">
+                                    <p class="font-bold text-white">Más info</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="card mt-30">
+                            <div class="flex justify-center">
+                                <img src="./img/05.webp" alt="" class="card-img">
+                            </div>
+                            <h3 class="card-titulo">Refrescamiento facial</h3>
+                            <p class="card-parrafo">Consiste en utilizar la grasa de la cual se obtiene generalmente del
+                                abdomen y
+                                después de
+                                purificarla y librarla de impurezas, se inyecta nuevamente en el rostro del
+                                paciente.
+                                Con este procedimiento quirúrgico se logra devolver el volumen juvenil que tiene la
+                                cara
+                                durante su juventud, ya que corrige la pérdida del volumen del rostro.</p>
+                            <div class="card-contenedorboton">
+                                <a class="whatsapp-button card-boton">
+                                    <img src="" alt="">
+                                    <p class="font-bold text-white">Más info</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="card mt-30">
+                            <div class="flex justify-center">
+                                <img src="./img/06.webp" alt="" class="card-img">
+                            </div>
+                            <h3 class="card-titulo">Cirugía de nariz en hombres</h3>
+                            <p class="card-parrafo">Cuando se realiza la cirugía de nariz en el sexo masculino lo que
+                                usted desea es
+                                obtener
+                                una nariz recta y con angulaciones de acuerdo al rostro de cada uno de los pacientes
+                                para que el resultado final sea un rostro masculino y de facciones bien
+                                determinadas.
+                            </p>
+                            <div class="card-contenedorboton">
+                                <a class="whatsapp-button card-boton">
+                                    <img src="" alt="">
+                                    <p class="font-bold text-white">Más info</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="card mt-30">
+                            <div class="flex justify-center">
+                                <img src="./img/07.webp" alt="" class="card-img">
+                            </div>
+                            <h3 class="card-titulo">Cirugía facial reconstructiva</h3>
+                            <p class="card-parrafo">Ideal para pacientes con afecciones que pueden presentarse desde el
+                                nacimiento, como
+                                marcas de nacimiento en la cara, labio leporino y paladar hendido, orejas salientes
+                                y
+                                una sonrisa torcida. Otras afecciones que son el resultado de accidentes,
+                                traumatismos,
+                                quemaduras o cirugía previa también se corrigen con este tipo de cirugía.</p>
+                            <div class="card-contenedorboton">
+
+                                <a class="whatsapp-button card-boton">
+                                    <img src="" alt="">
+                                    <p class="font-bold text-white">Más info</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="card mt-30">
+                            <div class="flex justify-center">
+                                <img src="./img/08.webp" alt="" class="card-img">
+                            </div>
+                            <h3 class="card-titulo">Cervicoplastia</h3>
+                            <p class="card-parrafo">Es una cirugía enfocada especialmente a las personas que desean
+                                mejorar el aspecto
+                                del
+                                cuello, principalmente personas que tienen papada o que tienen muchos pliegues en la
+                                piel. La piel del cuello al paso de los años empieza a presenciar la papada caída o
+                                la
+                                acumulación de grasa en la zona. Con el Dr. Julián Trujillo y su equipo podrá estar
+                                seguro de todos los beneficios y resultados esperados.</p>
+                            <div class="card-contenedorboton">
+                                <a class="whatsapp-button card-boton">
+                                    <img src="" alt="">
+                                    <p class="font-bold text-white">Más info</p>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="card mt-30">
+                            <div class="flex justify-center">
+                                <img src="./img/09.webp" alt="" class="card-img">
+                            </div>
+                            <h3 class="card-titulo">Implantes de Cabello</h3>
+                            <p class="card-parrafo">Los implantes de cabello son un procedimiento ambulatorio que
+                                consiste en
+                                redistribuir de
+                                manera uniforme el cabello a las áreas donde el crecimiento es nulo, después de la
+                                intervención quirúrgica el cabello seguirá creciendo con resultados muy naturales.
+                            </p>
+                            <div class="card-contenedorboton">
+                                <a class="whatsapp-button card-boton">
+                                    <img src="" alt="">
+                                    <p class="font-bold text-white">Más info</p>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="testimonios" class="py-32">
+            <div class="container mx-auto">
+                <h2
+                    class="text-4xl font-semibold text-center mb-8 py-1.5 bg-linear-to-r from-[#314fb5] to-[#14b69c] bg-clip-text text-transparent">
+                    Algunos de Nuestros Pacientes Satisfechos</h2>
+                <div>
+                    <h3 class="text-center mb-1 font-medium text-2xl">Rinoplastia</h3>
+                    <div class="contenedor-cartas mt-5">
+                        <div class="carta">
+                            <!--==== ini carousel t1 ====-->
+                            <div class="contenedor-carousel">
+                                <div id="carousel1" class="contenedor-slider md:ps-10">
+                                    <!-- Slide 1 -->
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t2.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t4.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t5.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t6.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class=" w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t7.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t10.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t13.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t15.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t16.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t17.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t19.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t20.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t21.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t22.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t23.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t24.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t25.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <!-- Navigation Buttons -->
+                                <button id="prev1" class="next-left">&#8249;</button>
+                                <button id="next1" class="next-right">&#8250;</button>
+                                <!-- Pagination -->
+                            </div>
+
+                        </div>
+                        <div class="contenedor-indicadores">
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                            <span class="indicator1 indicator-base"></span>
+                        </div>
+                    </div>
+                    <h3 class="text-center mb-1 font-medium text-2xl mt-20">Rejuvenecimiento facial</h3>
+                    <div class="contenedor-cartas mt-5">
+                        <div class="carta">
+                            <!--==== ini carousel t1 ====-->
+                            <div class="contenedor-carousel">
+                                <div id="carousel2" class="contenedor-slider md:ps-10">
+                                    <!-- Slide 1 -->
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t1.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t3.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t8.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t9.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class=" w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t11.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t12.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t14.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t15.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t16.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t17.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                    <div class="slider">
+                                        <div class="w-full h-full flex justify-center rounded-lg">
+                                            <img src="./img/t18.webp" alt="" class="w-[400px] rounded-lg shadow-md">
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Navigation Buttons -->
+                                <button id="prev2" class="next-left">&#8249;</button>
+                                <button id="next2" class="next-right">&#8250;</button>
+                                <!-- Pagination -->
+                            </div>
+                        </div>
+                        <div class="contenedor-indicadores">
+                            <span class="indicator2 indicator-base"></span>
+                            <span class="indicator2 indicator-base"></span>
+                            <span class="indicator2 indicator-base"></span>
+                            <span class="indicator2 indicator-base"></span>
+                            <span class="indicator2 indicator-base"></span>
+                            <span class="indicator2 indicator-base"></span>
+                            <span class="indicator2 indicator-base"></span>
+                            <span class="indicator2 indicator-base"></span>
+                            <span class="indicator2 indicator-base"></span>
+                            <span class="indicator2 indicator-base"></span>
+                            <span class="indicator2 indicator-base"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="PielGruesa" class="bg-[#c3a176] mb-32">
+            <div class="container mx-auto grid grid-col-1 md:grid-cols-5">
+                <div class="flex justify-end md:col-span-2">
+                    <img src="./img/fondo7.png" alt=""
+                        class="h-[300px] md:h-[650px] md:drop-shadow-[-10px_0px_20px] md:drop-shadow-black/55 mask-b-from-80% md:mask-b-from-100% md:mask-l-from-90%">
+                </div>
+                <div
+                    class="z-10 md:col-span-3 flex justify-center items-center md:shadow-[-10px_0px_10px_0px] md:shadow-black/55 pb-10 md:pb-0 md:py-0 px-3 md:px-0">
+                    <div class="text-end md:text-start">
+                        <h2
+                            class="text-white text-4xl font-medium max-w-xl border-b border-white/50 mb-5 tracking-wide">
+                            ESPECIALISTA EN
+                            RINOPLASTIA PARA <span class="font-bold">PIEL
+                                GRUESA</span></h2>
+                        <p class="max-w-xl leading-7 text-white font-medium tracking-wide mb-3">El doctor Julían
+                            Trujillo es especialista en cirugía de narices anchas, ya que posee técnicas específicas que
+                            se distinguen entre la rinoplastia tradicional y que son importantes de considerar antes de
+                            realizar el procedimiento. Las características de la nariz mestiza o negroide tienen mayor
+                            enfoque en reducir el ancho, modificar la punta de la nariz y la abertura de los orificios
+                            nasales sin afectar la apariencia estética y los rasgos establecidos del rostro del
+                            paciente.</p>
+                        <div class="flex justify-end md:justify-start">
+                            <a
+                                class="whatsapp-button flex items-center gap-3 border-3 border-white rounded-md bg-green-500 px-4 py-2">
+                                <img src="./img/whatsapp.svg" alt="">
+                                <p class="font-semibold text-white text-xl">Más info aquí</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="pt-10">
+            <div class="container mx-auto grid gap-10 md:gap-0 grid-cols-1 md:grid-cols-2">
+                <div class="text-center flex flex-col items-center px-3 md:px-0">
+                    <h2
+                        class="mb-10 text-4xl font-bold bg-linear-to-r from-[#314fb5] to-[#14b69c] bg-clip-text text-transparent">
+                        ¿Qué esperas para dar el primer paso?</h2>
+                    <p class="md:leading-7 text-black/60 font-semibold text-sm md:text-base max-w-[566px] mb-5">Gracias
+                        al avance
+                        de las
+                        técnicas quirúrgicas de Dr. JULIAN TRUJILLO junto a su equipo, donde realiza procedimientos
+                        desde varios planos, los resultados se dan muy naturales y duraderos.</p>
+                    <p class="md:leading-7 text-black/60 font-semibold text-sm md:text-base max-w-[566px] mb-5">
+                        Ofrecemos una
+                        amplia gama
+                        de cirugías plásticas cosméticas, de rejuvenecimiento y reconstructivas.</p>
+                    <p class="font-bold mb-5">AGENDA TU VALORACIÓN VIRTUAL</p>
+                    <div class="flex justify-center">
+                        <a href="" class="bg-green-500 rounded-full px-5 py-3 text-white flex items-center gap-3">
+                            <img src="./img/whatsapp.svg" alt="">
+                            <p class="font-semibold">Más info por Whatsapp</p>
+                        </a>
+                    </div>
+                </div>
+                <div class="flex justify-end md:justify-center pe-8 md:pe-0 md:pl-20 pt-28">
+                    <div class="relative flex justify-center items-center">
+                        <div class="absolute -translate-y-4/5 -translate-x-3/6 md:-translate-1/2">
+                            <img src="./img/video-shape-1.png" alt=""
+                                class="absolute -bottom-1/4 -translate-x-0 md:-translate-x-11 -z-10 max-w-[250px] md:max-w-[434px]">
+                            <img src="./img/dr1.webp" alt="" class="rounded-xl">
+                        </div>
+                        <img src="./img/dr2.webp" alt="" class="max-w-[250px] md:max-w-[434px] rounded-xl">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="mt-20">
+            <div class="container mx-auto flex flex-col md:flex-row justify-center md:justify-around gap-6 md:gap-0">
+                <div class="flex justify-center">
+                    <iframe class="w-[380px] md:w-[310px] h-[210px]" src="https://www.youtube.com/embed/01wXb5J3XlE"
+                        title="DR. JULIÁN TRUJILLO HABLA SOBRE RINOPLASTIA" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="flex justify-center">
+                    <iframe class="w-[380px] md:w-[310px] h-[210px]" src="https://www.youtube.com/embed/C8LTDgzxVCk"
+                        title="DR JULIAN TRUJILLO / CASO PÁRPADOS CAÍDOS (PTOSIS PALPEBRAL)" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="flex justify-center">
+                    <iframe class="w-[380px] md:w-[310px] h-[210px]" src="https://www.youtube.com/embed/cABu7YABrO4"
+                        title="CIRUGIA MELISSA DR JULIAN TRUJILLO" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="flex justify-center">
+                    <iframe class="w-[380px] md:w-[310px] h-[210px]" src="https://www.youtube.com/embed/tItwBgaNPoQ"
+                        title="Dr Julián Trujillo" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+        <section class="mt-20">
+            <div class="max-w-5xl mx-auto">
+                <h2
+                    class="text-3xl font-bold bg-linear-to-r text-center from-[#314fb5] to-[#14b69c] bg-clip-text text-transparent">
+                    Preguntas frecuentes que responde el Doctor Julián Trujillo
+                </h2>
+                <div class="space-y-4 mt-10 px-3 md:px-0">
+                    <!-- Item 1 -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden border border-gray-300">
+                        <button onclick="toggle(1)"
+                            class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-50 transition">
+                            <span class="font-semibold text-gray-800">¿Cómo se realiza la rinoplastia en Cali?</span>
+                            <svg id="icon-1" class="w-5 h-5 text-gray-600 transform transition-transform duration-300"
+                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div id="content-1" class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="px-6 py-4 text-gray-600 border-t border-gray-100">
+                                La incisión se hace con una pequeña incisión dentro de la nariz o dentro de la nariz y
+                                debajo de la punta de la nariz. La piel se separa del hueso y el cartílago subyacentes y
+                                luego se esculpe en la forma deseada. Vuelva a dibujar la piel sobre la nueva estructura
+                                y cierre la incisión.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden border border-gray-300">
+                        <button onclick="toggle(2)"
+                            class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-50 transition">
+                            <span class="font-semibold text-gray-800">¿Hay algo que deba evitar antes de hacerme una
+                                cirugía facial?</span>
+                            <svg id="icon-2" class="w-5 h-5 text-gray-600 transform transition-transform duration-300"
+                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div id="content-2" class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="px-6 py-4 text-gray-600 border-t border-gray-100">
+                                Es importante evitar tomar ciertos medicamentos, vitaminas y hierbas durante 2 semanas
+                                antes de la cirugía para evitar causar más sangrado de lo normal. Estas listas deben ser
+                                proporcionadas por su cirujano el Dr Julián Trujillo.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden  border border-gray-300">
+                        <button onclick="toggle(3)"
+                            class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-gray-50 transition">
+                            <span class="font-semibold text-gray-800">¿Puedo hacer mi nariz más pequeña?</span>
+                            <svg id="icon-3" class="w-5 h-5 text-gray-600 transform transition-transform duration-300"
+                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <div id="content-3" class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                            <div class="px-6 py-4 text-gray-600 border-t border-gray-100">
+                                Es una pregunta muy importante porque hay pacientes con una nariz muy protuberante, en
+                                donde también hay que intervenir los cartílagos y, sobre todo, el centro de la nariz. Un
+                                tabique y, por ejemplo, un cartílago cuadrado pueden acortar la nariz y darle una mejor
+                                proyección. Por supuesto, sabemos cómo acortar la nariz y quitar la joroba si es muy
+                                grande. La realización de la cirugía será de acuerdo al rostro de cada paciente.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer id="contacto" class="fondo1">
+        <div class="max-w-7xl mx-auto pt-10 mt-20">
+            <h2 class="text-2xl md:text-5xl font-semibold text-white text-center">CONTACTA AHORA AL DR JULIÁN TRUJILLO
+            </h2>
+            <div class="grid gap-6 grid-cols-1 md:grid-cols-5 border-b border-white/50 pt-10 pb-5 px-2">
+                <div class="md:col-span-2 bg-white rounded-xl flex gap-4 py-5 ps-5">
+                    <svg class="stroke-blue-500" fill="none" stroke-linecap="round" stroke-linejoin="round"
+                        stroke-width="2" viewBox="0 0 24 24" width="35" height="35">
+                        <path
+                            d="M15.05 5A5 5 0 0 1 19 8.95M15.05 1A9 9 0 0 1 23 8.94m-1 7.98v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                    <div>
+                        <h3 class="text-xl font-semibold">Llama ahora al Dr Trujillo</h3>
+                        <a href="tel:+57-317-432-8139" class="text-black/70">317 432 8139</a>
+                        <p class="text-black/70">Tel: (602) 661 8889</p>
+                    </div>
+                </div>
+
+                <div class="md:col-span-3 bg-white rounded-xl flex gap-4 py-5 ps-5">
+                    <svg class="stroke-blue-500" viewBox="0 0 512 512" width="45" height="45">
+                        <path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="32"
+                            d="M256,48c-79.5,0-144,61.39-144,137,0,87,96,224.87,131.25,272.49a15.77,15.77,0,0,0,25.5,0C304,409.89,400,272.07,400,185,400,109.39,335.5,48,256,48Z" />
+                        <circle cx="256" cy="192" r="48" fill="none" stroke-linecap="round" stroke-linejoin="round"
+                            stroke-width="32" />
+                    </svg>
+                    <div>
+                        <h3 class="text-xl font-semibold">Dirección Consultorio Dr Trujillo</h3>
+                        <p class="text-black/70">📍 Calle 5 # 38 - 25 Cons. 101-106 Cali, Colombia</p>
+                        <p class="text-black/70">Edificio plaza San Fernando Frente a la clínica San Fernando
+                            enseguida de la Cruz Roja
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-5 mx-3">
+                <iframe title="dr julian trujillo direccion"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d995.6698748694255!2d-76.54524426152999!3d3.4279863903538565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e30a69e92508599%3A0x164a5706d1525386!2sEdificio%20Plaza%20San%20Fernando!5e0!3m2!1ses-419!2sco!4v1583959964583!5m2!1ses-419!2sco"
+                    width="100%" height="400" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false"
+                    tabindex="0"></iframe>
+            </div>
+        </div>
+        <div class="bg-blue-950 mt-10">
+            <div class="max-w-7xl mx-auto py-10">
+                <div class="grid grid-cols-1 md:grid-cols-2 border-b pb-10 border-gray-600">
+                    <div class="flex justify-center items-center">
+                        <a href="">
+                            <img src="./img/logo.svg" alt="">
+                        </a>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <p class="text-white">Síguenos por nuestras redes sociales</p>
+                        <div class="flex gap-2 mt-3">
+                            <a href="https://www.facebook.com/drjuliantrujillo" target="_blank">
+                                <svg viewBox="0 0 24 24" width="40" height="40" fill="#fff">
+                                    <path fill="none" d="M0 0h24v24H0z" />
+                                    <path
+                                        d="M13 19.938A8.001 8.001 0 0 0 12 4a8 8 0 0 0-1 15.938V14H9v-2h2v-1.654c0-1.337.14-1.822.4-2.311A2.726 2.726 0 0 1 12.536 6.9c.382-.205.857-.328 1.687-.381.329-.021.755.005 1.278.08v1.9H15c-.917 0-1.296.043-1.522.164a.727.727 0 0 0-.314.314c-.12.226-.164.45-.164 1.368V12h2.5l-.5 2h-2v5.938zM12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z" />
+                                </svg>
+                            </a>
+                            <a href="https://www.instagram.com/doctorjuliantrujillo/" target="_blank">
+                                <svg viewBox="0 0 24 24" width="40" height="40" fill="#fff">
+                                    <path fill="none" d="M0 0h24v24H0z" />
+                                    <path
+                                        d="M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm0-2a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm6.5-.25a1.25 1.25 0 0 1-2.5 0 1.25 1.25 0 0 1 2.5 0zM12 4c-2.474 0-2.878.007-4.029.058-.784.037-1.31.142-1.798.332-.434.168-.747.369-1.08.703a2.89 2.89 0 0 0-.704 1.08c-.19.49-.295 1.015-.331 1.798C4.006 9.075 4 9.461 4 12c0 2.474.007 2.878.058 4.029.037.783.142 1.31.331 1.797.17.435.37.748.702 1.08.337.336.65.537 1.08.703.494.191 1.02.297 1.8.333C9.075 19.994 9.461 20 12 20c2.474 0 2.878-.007 4.029-.058.782-.037 1.309-.142 1.797-.331.433-.169.748-.37 1.08-.702.337-.337.538-.65.704-1.08.19-.493.296-1.02.332-1.8.052-1.104.058-1.49.058-4.029 0-2.474-.007-2.878-.058-4.029-.037-.782-.142-1.31-.332-1.798a2.911 2.911 0 0 0-.703-1.08 2.884 2.884 0 0 0-1.08-.704c-.49-.19-1.016-.295-1.798-.331C14.925 4.006 14.539 4 12 4zm0-2c2.717 0 3.056.01 4.122.06 1.065.05 1.79.217 2.428.465.66.254 1.216.598 1.772 1.153a4.908 4.908 0 0 1 1.153 1.772c.247.637.415 1.363.465 2.428.047 1.066.06 1.405.06 4.122 0 2.717-.01 3.056-.06 4.122-.05 1.065-.218 1.79-.465 2.428a4.883 4.883 0 0 1-1.153 1.772 4.915 4.915 0 0 1-1.772 1.153c-.637.247-1.363.415-2.428.465-1.066.047-1.405.06-4.122.06-2.717 0-3.056-.01-4.122-.06-1.065-.05-1.79-.218-2.428-.465a4.89 4.89 0 0 1-1.772-1.153 4.904 4.904 0 0 1-1.153-1.772c-.248-.637-.415-1.363-.465-2.428C2.013 15.056 2 14.717 2 12c0-2.717.01-3.056.06-4.122.05-1.066.217-1.79.465-2.428a4.88 4.88 0 0 1 1.153-1.772A4.897 4.897 0 0 1 5.45 2.525c.638-.248 1.362-.415 2.428-.465C8.944 2.013 9.283 2 12 2z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-5 text-center text-white">
+                    <p>Copyright 2023 | Dr Julián Trujillo</p>
+                    <p>Cali, Colombia</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const navMobile = document.getElementById('nav-mobile');
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+
+            // Mostrar el nav solo cuando haya scroll mayor a 100px
+            if (currentScroll > 400) {
+                navMobile.classList.remove('-translate-y-full');
+                navMobile.classList.add('translate-y-0');
+            } else {
+                navMobile.classList.add('-translate-y-full');
+                navMobile.classList.remove('translate-y-0');
+            }
+        });
+
+
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const botonMobil = document.getElementById('boton-mobil');
+            const menuMobil = document.getElementById('menu-mobil');
+
+            if (botonMobil && menuMobil) {
+                botonMobil.addEventListener('click', function () {
+                    menuMobil.classList.toggle('hidden');
+                });
+
+                // Cerrar menú al hacer clic en cualquier enlace
+                const enlaces = menuMobil.querySelectorAll('a');
+                enlaces.forEach(enlace => {
+                    enlace.addEventListener('click', function () {
+                        menuMobil.classList.add('hidden');
+                    });
+                });
+            }
+        });
+    </script>
+    <script>
+        function toggle(id) {
+            const content = document.getElementById(`content-${id}`);
+            const icon = document.getElementById(`icon-${id}`);
+
+            if (content.style.maxHeight && content.style.maxHeight !== '0px') {
+                content.style.maxHeight = '0px';
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                content.style.maxHeight = content.scrollHeight + 'px';
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+    </script>
+    <script src="./script.js"></script>
+    <script>
+        let currentSlide = 0;
+        const totalSlides = 3;
+        const track = document.getElementById('carouselTrack');
+        const indicators = document.querySelectorAll('.indicator');
+        let autoPlayInterval;
+
+        function updateCarousel() {
+            track.style.transform = `translateX(-${currentSlide * 100}%)`;
+
+            // Actualizar indicadores
+            indicators.forEach((indicator, index) => {
+                if (index === currentSlide) {
+                    indicator.classList.remove('bg-white/50', 'w-3');
+                    indicator.classList.add('bg-white', 'w-8');
+                } else {
+                    indicator.classList.remove('bg-white', 'w-8');
+                    indicator.classList.add('bg-white/50', 'w-3');
+                }
+            });
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateCarousel();
+            resetAutoPlay();
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateCarousel();
+            resetAutoPlay();
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            updateCarousel();
+            resetAutoPlay();
+        }
+
+        function startAutoPlay() {
+            autoPlayInterval = setInterval(nextSlide, 5000);
+        }
+
+        function resetAutoPlay() {
+            clearInterval(autoPlayInterval);
+            startAutoPlay();
+        }
+
+        // Iniciar auto-play al cargar
+        startAutoPlay();
+
+        // Pausar auto-play cuando el mouse está sobre el carrusel
+        const carousel = document.querySelector('.carousel-container');
+        carousel.addEventListener('mouseenter', () => {
+            clearInterval(autoPlayInterval);
+        });
+        carousel.addEventListener('mouseleave', () => {
+            startAutoPlay();
+        });
+
+        // Soporte para gestos táctiles en móvil
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        carousel.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+        });
+
+        carousel.addEventListener('touchend', (e) => {
+            touchEndX = e.changedTouches[0].screenX;
+            handleSwipe();
+        });
+
+        function handleSwipe() {
+            if (touchStartX - touchEndX > 50) {
+                nextSlide();
+            }
+            if (touchEndX - touchStartX > 50) {
+                prevSlide();
+            }
+        }
+    </script>
+    <script src="https://storage.googleapis.com/amaw-landing/2024/amaw-landing.js"></script>
+</body>
+
+</html>

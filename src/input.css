@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+    --font-kaushan: "Kaushan Script", cursive;
+}
+
+.fondo1 {
+    background-image: url('../img/fondo1.png');
+    background-size: cover;
+}
+
+.fondo2 {
+    background-image: url('../img/fondo2.webp'), linear-gradient(to right, #3594bf, #37a1bf);
+    background-repeat: repeat-x;
+}
+
+/** Procedimientos **/
+
+.card {
+    @apply relative bg-white rounded-xl;
+}
+
+.card-img {
+    @apply absolute -translate-y-1/2;
+}
+
+.card-titulo {
+    @apply text-3xl font-bold mt-28 text-center bg-linear-to-r from-[#314fb5] to-[#14b69c] bg-clip-text text-transparent border py-2;
+}
+
+.card-parrafo {
+    @apply text-center leading-7 px-4 text-black/55 font-medium mb-3;
+}
+
+.card-contenedorboton {
+    @apply flex justify-center my-6;
+}
+
+.card-boton {
+    @apply flex justify-center bg-green-600 hover:bg-green-500 py-3 px-6 rounded-full shadow-xl shadow-black/50 hover:scale-110 transition-all duration-300;
+}
+
+.contenedor-cartas {
+    @apply min-w-[365px] md:col-span-1 relative;
+}
+
+.carta {
+    @apply w-full rounded-t-lg rounded-b-lg;
+}
+
+.contenedor-carousel {
+    @apply relative overflow-hidden w-full;
+}
+
+.contenedor-slider {
+    @apply flex transition-transform duration-500 md:space-x-10;
+}
+
+.slider {
+    @apply w-full md:w-[250px] flex-shrink-0;
+}
+
+.next-left {
+    @apply absolute left-2 top-1/2 transform -translate-y-1/2 bg-black/50 text-white pt-0 pb-2 pl-2 pr-2 rounded-full hover:bg-black/100 hidden lg:block text-3xl;
+}
+
+.next-right {
+    @apply absolute right-2 top-1/2 transform -translate-y-1/2 bg-black/50 text-white pt-0 pb-2 pl-2 pr-2 rounded-full hover:bg-black/100 hidden lg:block text-3xl;
+}
+
+.contenedor-indicadores {
+    @apply flex justify-center space-x-2 mt-2;
+}
+
+.indicator-base {
+    @apply w-2 h-2 bg-black/65 rounded-full transition-all duration-300;
+}
+
+.indicator-active {
+    @apply w-6 bg-gradient-to-r from-[#314fb5] to-[#14b69c] rounded-full transition-all duration-300;
+}
+
+.carousel-container {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel-slide {
+    min-width: 100%;
+    flex-shrink: 0;
+}
